@@ -560,7 +560,7 @@ document.getElementById('formInscripcion').addEventListener('submit', async func
     totalApadrinamiento: calc.totalApadrinamiento,
     nombreApoderado: document.getElementById('nombreApoderado').value.trim(),
     telefonoEmergencia: document.getElementById('telefonoEmergencia').value.trim(),
-    rutApoderado: rutFirmaAdultoInput,
+    //rutApoderado: rutFirmaAdultoInput,
     salud: document.getElementById('salud').value.trim(),
     seguro: document.getElementById('seguro').value.trim(),
     enfermedad: document.getElementById('enfermedad').value.trim(),
