@@ -1,5 +1,5 @@
 // === CONFIGURACIÓN API (Pega aquí la URL /exec de tu implementación web de Apps Script) ===
-const API_URL = "https://script.google.com/macros/s/AKfycbyq0szVeWGV9qS7eilzd8Zg1IVQLS0bcD27SPz0T8eKky7t0SzgNYMNy36T2690h1Q5BA/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbzpqP4lndyvpEukpCOBzlfZPikbWcPBAJP8YPd1k1omFll3N3TO9ZaK0Ba36sYTvciUTg/exec";
 
 const TARIFAS_RESPALDO = {
   "M6 - M10": { mensualidad: "$26.000" },
